@@ -1,3 +1,4 @@
+# ==> Course en taxi
 
 prix = float(input ("entrer le prix au compteur :"))
 h = int(input ("entrer heur :"))
